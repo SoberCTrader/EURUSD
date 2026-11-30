@@ -1,11 +1,12 @@
 # EURUSD PHASE II - DATA RECEIPT & DIGEST
 
-Run: phase2_digest.py (python 3.12.14) at 2026-11-22 14:52:48 UTC. Input dir: `/workspace/EURUSD`. Files found: 17.
+Run: phase2_digest.py (python 3.12.14) at 2026-11-30 07:28:45 UTC. Input dir: `/workspace/EURUSD`. Files found: 18.
 
 ## MANIFEST
 
 | file | bytes | md5 | rows | first bar | last bar | tf | claimed | actual | symbol |
 |---|---|---|---|---|---|---|---|---|---|
+| CCMonthCapture EURUSD h1 20210101-20261130.csv | 2050598 | 398ff58db8838e39997c39fd35584f45 | 36262 | 2021-01-03 22:00:00 | 2026-11-30 06:00:00 | h1 | 2021-2026 | 2021-01-03 22:00:00 .. 2026-11-30 06:00:00 | EURUSD |
 | CCMonthCapture EURUSD h4 20130726-20231231.csv | 839440 | a367a8f0fe13280fcaea7501d5cb14fc | 14668 | 2013-07-26 05:00:00 | 2023-12-29 18:00:00 | h4 | 2013-2023 | 2013-07-26 05:00:00 .. 2023-12-29 18:00:00 | EURUSD |
 | CCMonthCapture EURUSD h4 20160726-20261121.csv | 829917 | c43bb479f659c0d3d68879ef4f90f5cd | 14500 | 2016-07-26 17:00:00 | 2026-11-20 18:00:00 | h4 | 2016-2026 | 2016-07-26 17:00:00 .. 2026-11-20 18:00:00 | EURUSD |
 | CCMonthCapture EURUSD t100 20220101-20221231.csv | 11303881 | d8b1c7e08301ea56586d0b5d0a377310 | 203606 | 2022-01-02 23:00:53 | 2022-12-30 21:54:48 | t100 | 2022 | 2022-01-02 23:00:53 .. 2022-12-30 21:54:48 | EURUSD |
@@ -24,6 +25,7 @@ Run: phase2_digest.py (python 3.12.14) at 2026-11-22 14:52:48 UTC. Input dir: `/
 | CCMonthCapture EURUSD t750 20250101-20251231.csv | 1110776 | 0919bbf78de1c425c5b5d6e6da5e602c | 19991 | 2025-01-01 22:23:31 | 2025-12-31 21:02:57 | t750 | 2025 | 2025-01-01 22:23:31 .. 2025-12-31 21:02:57 | EURUSD |
 | CCMonthCapture EURUSD t750 20260101-20261122.csv | 1029646 | bebdcae7ca588e84a0d3eb70474891af | 18533 | 2026-01-01 22:43:10 | 2026-11-20 20:52:35 | t750 | 2026 | 2026-01-01 22:43:10 .. 2026-11-20 20:52:35 | EURUSD |
 
+- **h1**: 36262 rows (1 file), 2021-01-03 22:00:00 .. 2026-11-30 06:00:00; overlap 0/0 identical, 0 conflicts.
 - **h4**: 19168 rows (2 files), 2013-07-26 05:00:00 .. 2026-11-20 18:00:00; overlap 10000/10000 identical, 0 conflicts.
 - **t100**: 772634 rows (6 files), 2022-01-02 23:00:53 .. 2026-11-20 21:50:05; overlap 0/0 identical, 0 conflicts.
 - **t7**: 643080 rows (4 files), 2026-07-01 00:00:01 .. 2026-10-30 20:56:57; overlap 0/0 identical, 0 conflicts.
@@ -31,6 +33,7 @@ Run: phase2_digest.py (python 3.12.14) at 2026-11-22 14:52:48 UTC. Input dir: `/
 
 ## FORMAT
 
+- CCMonthCapture EURUSD h1 20210101-20261130.csv: 7 fields date,time,O,H,L,C,V confirmed
 - CCMonthCapture EURUSD h4 20130726-20231231.csv: 7 fields date,time,O,H,L,C,V confirmed
 - CCMonthCapture EURUSD h4 20160726-20261121.csv: 7 fields date,time,O,H,L,C,V confirmed
 - CCMonthCapture EURUSD t100 20220101-20221231.csv: 7 fields date,time,O,H,L,C,V confirmed
@@ -51,6 +54,7 @@ Run: phase2_digest.py (python 3.12.14) at 2026-11-22 14:52:48 UTC. Input dir: `/
 
 ## INTEGRITY
 
+- **h1**: wrong-field-count 0; OHLC violations 0; duplicate ts 0; non-monotonic 0; zero-range 0; zero-volume 0.
 - **h4**: wrong-field-count 0; OHLC violations 0; duplicate ts 0; non-monotonic 0; zero-range 1; zero-volume 0.
 - **t100**: wrong-field-count 0; OHLC violations 0; duplicate ts 0; non-monotonic 0; zero-range 0; zero-volume 0.
 - **t7**: wrong-field-count 0; OHLC violations 0; duplicate ts 0; non-monotonic 0; zero-range 0; zero-volume 0.
@@ -59,25 +63,29 @@ Run: phase2_digest.py (python 3.12.14) at 2026-11-22 14:52:48 UTC. Input dir: `/
 ## GAPS & SEAMS
 
 Timezone evidence (finest timeframe t7): UTC: session-open days (first bar after a >6h gap) start at 21:00-23:59 in 100% of cases; the 21/22 split flips with US DST (EDT/EST), matching the 21:00/22:00 UTC session boundary (histogram in receipt.json).
+- h1 (thr 6.0h): weekend 304, holiday 4, UNEXPLAINED 1.
 - h4 (thr 10.0h): weekend 642, holiday 13, UNEXPLAINED 1.
 - t100 (thr 6.0h): weekend 254, holiday 4, UNEXPLAINED 0.
 - t7 (thr 6.0h): weekend 17, holiday 0, UNEXPLAINED 0.
 - t750 (thr 6.0h): weekend 254, holiday 4, UNEXPLAINED 0.
+  - UNEXPLAINED 2026-03-31 23:00:00 -> 2026-05-01 00:00:00 (721.0h)
   - UNEXPLAINED 2020-12-31 18:00:00 -> 2022-01-02 22:00:00 (8812.0h)
-- holiday gaps by name: Christmas x11; New Year's Day x10
+- holiday gaps by name: Christmas x13; New Year's Day x12
+- hole map **h1**: 28 zero-bar days: 2022-12-25, 2023-12-24 ... (full map in receipt.json)
 - hole map **h4**: 308 zero-bar days (incl. 48 Fridays - this timeframe has no Friday bars in part of its range): 2017-01-01, 2017-12-24 ... (full map in receipt.json)
 - hole map **t100**: 3 zero-bar days: 2022-12-25, 2023-12-24 ... (full map in receipt.json)
 - hole map **t7**: 0 zero-bar days: 
 - hole map **t750**: 3 zero-bar days: 2022-12-25, 2023-12-24 ... (full map in receipt.json)
-- weekend seams: 1165 total across timeframes, mean |drift| 0.06%, worst 5:
+- weekend seams: 1469 total across timeframes, mean |drift| 0.07%, worst 5:
   - [h4] 2017-04-21 17:00:00 -> 2017-04-23 21:00:00 close 1.07238 reopen 1.09089 drift +0.01850 (1.73%)
   - [h4] 2015-06-26 17:00:00 -> 2015-06-28 21:00:00 close 1.11634 reopen 1.10055 drift -0.01580 (-1.41%)
+  - [h1] 2022-02-25 21:00:00 -> 2022-02-27 22:00:00 close 1.12718 reopen 1.11280 drift -0.01440 (-1.28%)
   - [h4] 2022-02-25 18:00:00 -> 2022-02-27 22:00:00 close 1.12718 reopen 1.11280 drift -0.01440 (-1.28%)
   - [h4] 2015-07-03 17:00:00 -> 2015-07-05 21:00:00 close 1.11146 reopen 1.09879 drift -0.01270 (-1.14%)
-  - [h4] 2015-01-02 18:00:00 -> 2015-01-04 22:00:00 close 1.20013 reopen 1.18778 drift -0.01230 (-1.03%)
 
 ## BAD TICKS
 
+- **h1**: 3 flagged bars (C x2; delta_close x1). Full rows in anomalies.csv.
 - **h4**: 15 flagged bars (delta_close x11; C x4; wick x4). Full rows in anomalies.csv.
 - **t100**: 0 flagged bars (). Full rows in anomalies.csv.
 - **t7**: 1 flagged bars (H x1). Full rows in anomalies.csv.
@@ -92,6 +100,10 @@ Timezone evidence (finest timeframe t7): UTC: session-open days (first bar after
 ## CALIBRATION DIGEST
 
 (per-year tables shown for 2021+; full history incl. pre-2021 in receipt.json. Cost tiers for EURUSD: base 0.0000, stress 0.0000 per unit = 0.10000/0.30000 pips, as % of avg bar range.)
+
+### h1 (reference bars/day ~n/a; ref ticks/day ~n/a (no tick file this run))
+
+- h1: cross-validation/synthetic frame; per-year table and 2021+ stats in receipt.json.
 
 ### h4 (reference bars/day ~n/a; ref ticks/day ~n/a (no tick file this run))
 
