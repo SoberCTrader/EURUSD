@@ -114,6 +114,8 @@ def infer_timeframe(name):
     m = re.search(r"(?<![a-z0-9])d(\d+)(?![a-z0-9])", n)
     if m:
         return "d" + m.group(1), int(m.group(1)) * 86400
+    if re.search(r"(?<![a-z0-9])d(?![a-z0-9])", n):
+        return "d1", 86400
     return "unknown", None
 
 
@@ -831,7 +833,7 @@ def main():
     files = []
     for name in sorted(os.listdir(indir)):
         p = os.path.join(indir, name)
-        if os.path.isfile(p) and name.lower().endswith(".csv") and name.lower() != "anomalies.csv":
+        if os.path.isfile(p) and name.lower().endswith((".csv", ".txt")) and name.lower() != "anomalies.csv":
             files.append(load_file(p))
 
     manifest = []

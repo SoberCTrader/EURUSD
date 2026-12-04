@@ -1,5 +1,5 @@
 {
- "run": "2026-11-30 07:28:45 UTC",
+ "run": "2026-12-04 11:13:34 UTC",
  "tool": "phase2_digest.py",
  "python": "3.12.14",
  "instrument": "EURUSD",
@@ -60,6 +60,26 @@
    "actual": "2016-07-26 17:00:00 .. 2026-11-20 18:00:00",
    "symbol": "EURUSD-consistent",
    "symbol_note": "median 1.11685 in [0.95510..1.25489]",
+   "header": null,
+   "swapped": false,
+   "delim": ",",
+   "bad_nf_count": 0,
+   "bad_nf": [],
+   "tick_size": 14400
+  },
+  {
+   "name": "CCMonthCapture EURUSD h4 20261113-20261203.csv",
+   "bytes": 5173,
+   "md5": "8abff04054a6787ddbef194463a592f2",
+   "rows": 90,
+   "kind": "bar",
+   "first": "2026-11-13 02:00:00",
+   "last": "2026-12-03 22:00:00",
+   "tf": "h4",
+   "claimed": "2026 dates:2026-11-13,2026-12-03",
+   "actual": "2026-11-13 02:00:00 .. 2026-12-03 22:00:00",
+   "symbol": "EURUSD-consistent",
+   "symbol_note": "median 1.09660 in [1.08117..1.10592]",
    "header": null,
    "swapped": false,
    "delim": ",",
@@ -180,6 +200,26 @@
    "actual": "2026-07-01 00:00:13 .. 2026-11-20 21:50:05",
    "symbol": "EURUSD-consistent",
    "symbol_note": "median 1.14026 in [1.09543..1.17105]",
+   "header": null,
+   "swapped": false,
+   "delim": ",",
+   "bad_nf_count": 0,
+   "bad_nf": [],
+   "tick_size": 100
+  },
+  {
+   "name": "CCMonthCapture EURUSD t100 20261113-20261203.csv",
+   "bytes": 506284,
+   "md5": "97a9d2dbc51c47b8beeed0203669379e",
+   "rows": 9110,
+   "kind": "bar",
+   "first": "2026-11-13 00:02:03",
+   "last": "2026-12-03 23:49:11",
+   "tf": "t100",
+   "claimed": "2026 dates:2026-11-13,2026-12-03",
+   "actual": "2026-11-13 00:02:03 .. 2026-12-03 23:49:11",
+   "symbol": "EURUSD-consistent",
+   "symbol_note": "median 1.09642 in [1.08079..1.10720]",
    "header": null,
    "swapped": false,
    "delim": ",",
@@ -366,10 +406,59 @@
    "bad_nf_count": 0,
    "bad_nf": [],
    "tick_size": 750
+  },
+  {
+   "name": "CCMonthCapture EURUSD t750 20261113-20261203.csv",
+   "bytes": 67457,
+   "md5": "941473cd7405f259f3c061d8294ad1f5",
+   "rows": 1214,
+   "kind": "bar",
+   "first": "2026-11-13 00:15:26",
+   "last": "2026-12-03 23:39:26",
+   "tf": "t750",
+   "claimed": "2026 dates:2026-11-13,2026-12-03",
+   "actual": "2026-11-13 00:15:26 .. 2026-12-03 23:39:26",
+   "symbol": "EURUSD-consistent",
+   "symbol_note": "median 1.09639 in [1.08109..1.10682]",
+   "header": null,
+   "swapped": false,
+   "delim": ",",
+   "bad_nf_count": 0,
+   "bad_nf": [],
+   "tick_size": 750
+  },
+  {
+   "name": "EU D Nov.txt",
+   "bytes": 2133,
+   "md5": "03fc777d3b390d826e526972d1e4d0db",
+   "rows": 36,
+   "kind": "bar",
+   "first": "2026-10-15 21:00:00",
+   "last": "2026-12-03 22:00:00",
+   "tf": "d1",
+   "claimed": "not stated in filename",
+   "actual": "2026-10-15 21:00:00 .. 2026-12-03 22:00:00",
+   "symbol": "EURUSD-consistent",
+   "symbol_note": "median 1.11076 in [1.07948..1.12386]",
+   "header": null,
+   "swapped": false,
+   "delim": ",",
+   "bad_nf_count": 0,
+   "bad_nf": [],
+   "tick_size": 86400
   }
  ],
  "suspect_files": [],
  "merged": {
+  "d1": {
+   "rows": 36,
+   "first": "2026-10-15 21:00:00",
+   "last": "2026-12-03 22:00:00",
+   "active_days": 36,
+   "agree": 0,
+   "overlap": 0,
+   "conflicts": 0
+  },
   "h1": {
    "rows": 36262,
    "first": "2021-01-03 22:00:00",
@@ -380,21 +469,21 @@
    "conflicts": 0
   },
   "h4": {
-   "rows": 19168,
+   "rows": 19223,
    "first": "2013-07-26 05:00:00",
-   "last": "2026-11-20 18:00:00",
-   "active_days": 3850,
-   "agree": 10000,
-   "overlap": 10000,
+   "last": "2026-12-03 22:00:00",
+   "active_days": 3861,
+   "agree": 10035,
+   "overlap": 10035,
    "conflicts": 0
   },
   "t100": {
-   "rows": 772634,
+   "rows": 778360,
    "first": "2022-01-02 23:00:53",
-   "last": "2026-11-20 21:50:05",
-   "active_days": 1526,
-   "agree": 0,
-   "overlap": 0,
+   "last": "2026-12-03 23:49:11",
+   "active_days": 1537,
+   "agree": 3384,
+   "overlap": 3384,
    "conflicts": 0
   },
   "t7": {
@@ -407,16 +496,17 @@
    "conflicts": 0
   },
   "t750": {
-   "rows": 103016,
+   "rows": 103780,
    "first": "2022-01-02 23:05:58",
-   "last": "2026-11-20 20:52:35",
-   "active_days": 1526,
-   "agree": 0,
-   "overlap": 0,
+   "last": "2026-12-03 23:39:26",
+   "active_days": 1537,
+   "agree": 450,
+   "overlap": 450,
    "conflicts": 0
   }
  },
  "gap_thresholds_h": {
+  "d1": 60.0,
   "h1": 6.0,
   "h4": 10.0,
   "t100": 6.0,
@@ -424,6 +514,16 @@
   "t750": 6.0
  },
  "integrity": {
+  "d1": {
+   "duplicate_timestamps": 0,
+   "non_monotonic": [],
+   "non_monotonic_count": 0,
+   "ohlc_violations": [],
+   "ohlc_violation_count": 0,
+   "zero_range": 0,
+   "zero_volume": 0,
+   "wrong_field_count_rows": 0
+  },
   "h1": {
    "duplicate_timestamps": 0,
    "non_monotonic": [],
@@ -477,6 +577,62 @@
  },
  "conflicts": [],
  "gaps": [
+  {
+   "from": "2026-10-15 21:00:00",
+   "to": "2026-10-18 21:00:00",
+   "hours": 72.0,
+   "class": "weekend",
+   "note": "72.0h (Thu->Sun: no Friday bars in this range)",
+   "tf": "d1"
+  },
+  {
+   "from": "2026-10-22 21:00:00",
+   "to": "2026-10-25 21:00:00",
+   "hours": 72.0,
+   "class": "weekend",
+   "note": "72.0h (Thu->Sun: no Friday bars in this range)",
+   "tf": "d1"
+  },
+  {
+   "from": "2026-10-29 21:00:00",
+   "to": "2026-11-01 22:00:00",
+   "hours": 73.0,
+   "class": "weekend",
+   "note": "73.0h (Thu->Sun: no Friday bars in this range)",
+   "tf": "d1"
+  },
+  {
+   "from": "2026-11-05 22:00:00",
+   "to": "2026-11-08 22:00:00",
+   "hours": 72.0,
+   "class": "weekend",
+   "note": "72.0h (Thu->Sun: no Friday bars in this range)",
+   "tf": "d1"
+  },
+  {
+   "from": "2026-11-12 22:00:00",
+   "to": "2026-11-15 22:00:00",
+   "hours": 72.0,
+   "class": "weekend",
+   "note": "72.0h (Thu->Sun: no Friday bars in this range)",
+   "tf": "d1"
+  },
+  {
+   "from": "2026-11-19 22:00:00",
+   "to": "2026-11-22 22:00:00",
+   "hours": 72.0,
+   "class": "weekend",
+   "note": "72.0h (Thu->Sun: no Friday bars in this range)",
+   "tf": "d1"
+  },
+  {
+   "from": "2026-11-26 22:00:00",
+   "to": "2026-11-29 22:00:00",
+   "hours": 72.0,
+   "class": "weekend",
+   "note": "72.0h (Thu->Sun: no Friday bars in this range)",
+   "tf": "d1"
+  },
   {
    "from": "2021-01-08 21:00:00",
    "to": "2021-01-10 22:00:00",
@@ -8198,6 +8354,22 @@
    "tf": "h4"
   },
   {
+   "from": "2026-11-20 18:00:00",
+   "to": "2026-11-22 22:00:00",
+   "hours": 52.0,
+   "class": "weekend",
+   "note": "52.0h (DST-adjusted expected 49h)",
+   "tf": "h4"
+  },
+  {
+   "from": "2026-11-27 18:00:00",
+   "to": "2026-11-29 22:00:00",
+   "hours": 52.0,
+   "class": "weekend",
+   "note": "52.0h (DST-adjusted expected 49h)",
+   "tf": "h4"
+  },
+  {
    "from": "2022-01-07 21:51:35",
    "to": "2022-01-09 22:05:43",
    "hours": 48.24,
@@ -10259,6 +10431,22 @@
    "hours": 48.18,
    "class": "weekend",
    "note": "48.2h (DST-adjusted expected 49h)",
+   "tf": "t100"
+  },
+  {
+   "from": "2026-11-20 21:50:05",
+   "to": "2026-11-22 22:01:52",
+   "hours": 48.2,
+   "class": "weekend",
+   "note": "48.2h (DST-adjusted expected 49h)",
+   "tf": "t100"
+  },
+  {
+   "from": "2026-11-27 21:56:24",
+   "to": "2026-11-29 22:59:11",
+   "hours": 49.05,
+   "class": "weekend",
+   "note": "49.0h (DST-adjusted expected 49h)",
    "tf": "t100"
   },
   {
@@ -12460,32 +12648,60 @@
    "class": "weekend",
    "note": "49.5h (DST-adjusted expected 49h)",
    "tf": "t750"
+  },
+  {
+   "from": "2026-11-20 20:52:35",
+   "to": "2026-11-22 22:13:53",
+   "hours": 49.35,
+   "class": "weekend",
+   "note": "49.4h (DST-adjusted expected 49h)",
+   "tf": "t750"
+  },
+  {
+   "from": "2026-11-27 20:45:00",
+   "to": "2026-11-29 23:04:06",
+   "hours": 50.32,
+   "class": "weekend",
+   "note": "50.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
   }
  ],
  "gap_counts_per_tf": {
+  "d1": {
+   "weekend": 7
+  },
   "h1": {
    "weekend": 304,
    "holiday": 4,
    "UNEXPLAINED": 1
   },
   "h4": {
-   "weekend": 642,
+   "weekend": 644,
    "holiday": 13,
    "UNEXPLAINED": 1
   },
   "t100": {
-   "weekend": 254,
+   "weekend": 256,
    "holiday": 4
   },
   "t7": {
    "weekend": 17
   },
   "t750": {
-   "weekend": 254,
+   "weekend": 256,
    "holiday": 4
   }
  },
  "hole_map": {
+  "d1": [
+   "2026-10-16",
+   "2026-10-23",
+   "2026-10-30",
+   "2026-11-06",
+   "2026-11-13",
+   "2026-11-20",
+   "2026-11-27"
+  ],
   "h1": [
    "2022-12-25",
    "2023-12-24",
@@ -12839,6 +13055,7 @@
   ]
  },
  "weekend_seams": {
+  "d1": [],
   "h1": [
    {
     "from": "2022-02-25 21:00:00",
@@ -19278,6 +19495,15 @@
     "tf": "h4"
    },
    {
+    "from": "2026-11-27 18:00:00",
+    "to": "2026-11-29 22:00:00",
+    "prev_close": 1.0934,
+    "reopen": 1.09382,
+    "drift": 0.0004,
+    "drift_pct": 0.0384,
+    "tf": "h4"
+   },
+   {
     "from": "2015-07-31 17:00:00",
     "to": "2015-08-02 21:00:00",
     "prev_close": 1.09843,
@@ -19941,6 +20167,15 @@
     "reopen": 1.13614,
     "drift": 0.0003,
     "drift_pct": 0.0255,
+    "tf": "h4"
+   },
+   {
+    "from": "2026-11-20 18:00:00",
+    "to": "2026-11-22 22:00:00",
+    "prev_close": 1.09653,
+    "reopen": 1.09625,
+    "drift": -0.0003,
+    "drift_pct": -0.0255,
     "tf": "h4"
    },
    {
@@ -21410,6 +21645,15 @@
     "reopen": 1.1221,
     "drift": 0.0003,
     "drift_pct": 0.0303,
+    "tf": "t100"
+   },
+   {
+    "from": "2026-11-20 21:50:05",
+    "to": "2026-11-22 22:01:52",
+    "prev_close": 1.09652,
+    "reopen": 1.09624,
+    "drift": -0.0003,
+    "drift_pct": -0.0255,
     "tf": "t100"
    },
    {
@@ -23600,6 +23844,15 @@
     "tf": "t100"
    },
    {
+    "from": "2026-11-27 21:56:24",
+    "to": "2026-11-29 22:59:11",
+    "prev_close": 1.09309,
+    "reopen": 1.0931,
+    "drift": 0.0,
+    "drift_pct": 0.0009,
+    "tf": "t100"
+   },
+   {
     "from": "2026-01-23 21:56:00",
     "to": "2026-01-25 22:01:45",
     "prev_close": 1.18648,
@@ -23783,6 +24036,15 @@
    }
   ],
   "t750": [
+   {
+    "from": "2026-11-20 20:52:35",
+    "to": "2026-11-22 22:13:53",
+    "prev_close": 1.09629,
+    "reopen": 1.09707,
+    "drift": 0.0008,
+    "drift_pct": 0.0711,
+    "tf": "t750"
+   },
    {
     "from": "2026-10-30 20:22:30",
     "to": "2026-11-01 23:01:54",
@@ -26025,6 +26287,15 @@
     "tf": "t750"
    },
    {
+    "from": "2026-11-27 20:45:00",
+    "to": "2026-11-29 23:04:06",
+    "prev_close": 1.09388,
+    "reopen": 1.09389,
+    "drift": 0.0,
+    "drift_pct": 0.0009,
+    "tf": "t750"
+   },
+   {
     "from": "2025-07-04 20:48:28",
     "to": "2025-07-06 22:02:44",
     "prev_close": 1.17782,
@@ -26072,6 +26343,7 @@
   ]
  },
  "anomaly_counts": {
+  "d1": 0,
   "h1": 3,
   "h4": 15,
   "t100": 0,
@@ -26079,11 +26351,121 @@
   "t750": 1
  },
  "cross_validation": [
+  "daily H/L t7 vs d1, printed-day: 11 days, H match 0 (0.0%), L match 1 (9.1%)",
+  "daily H/L t7 vs d1, session-day: 11 days, H match 11 (100.0%), L match 8 (72.7%)",
   "daily H/L t7 vs h4, printed-day: 105 days, H match 11, L match 21",
-  "daily H/L t7 vs h4, session-day: 88 days, H match 14, L match 4"
+  "daily H/L t7 vs h4, session-day: 88 days, H match 14, L match 4",
+  "daily H/L h4 vs d1, session-day: 35 days, H match 26 (74.3%), L match 25 (71.4%) - h4 grid is offset from the d1 day stamp, both readings reported"
  ],
  "phase_sweeps": {},
  "reconciliations": {
+  "t7_vs_d1_printed": {
+   "mode": "printed",
+   "days_compared": 11,
+   "high_match": 0,
+   "low_match": 1,
+   "mismatches": [
+    {
+     "day": "2026-10-15",
+     "fine_H": 1.12411,
+     "fine_L": 1.11843,
+     "daily_H": 1.12693,
+     "daily_L": 1.12081
+    },
+    {
+     "day": "2026-10-18",
+     "fine_H": 1.12305,
+     "fine_L": 1.11807,
+     "daily_H": 1.12347,
+     "daily_L": 1.11807
+    },
+    {
+     "day": "2026-10-19",
+     "fine_H": 1.12347,
+     "fine_L": 1.11865,
+     "daily_H": 1.12607,
+     "daily_L": 1.12046
+    },
+    {
+     "day": "2026-10-20",
+     "fine_H": 1.12607,
+     "fine_L": 1.12046,
+     "daily_H": 1.12407,
+     "daily_L": 1.1214
+    },
+    {
+     "day": "2026-10-21",
+     "fine_H": 1.12407,
+     "fine_L": 1.1214,
+     "daily_H": 1.1256,
+     "daily_L": 1.11885
+    },
+    {
+     "day": "2026-10-22",
+     "fine_H": 1.1256,
+     "fine_L": 1.11885,
+     "daily_H": 1.12265,
+     "daily_L": 1.11845
+    },
+    {
+     "day": "2026-10-25",
+     "fine_H": 1.12234,
+     "fine_L": 1.12021,
+     "daily_H": 1.12266,
+     "daily_L": 1.11732
+    },
+    {
+     "day": "2026-10-26",
+     "fine_H": 1.12266,
+     "fine_L": 1.11721,
+     "daily_H": 1.11769,
+     "daily_L": 1.11219
+    },
+    {
+     "day": "2026-10-27",
+     "fine_H": 1.11769,
+     "fine_L": 1.11219,
+     "daily_H": 1.11695,
+     "daily_L": 1.1113
+    },
+    {
+     "day": "2026-10-28",
+     "fine_H": 1.11695,
+     "fine_L": 1.1113,
+     "daily_H": 1.11853,
+     "daily_L": 1.11047
+    }
+   ]
+  },
+  "t7_vs_d1_session": {
+   "mode": "session",
+   "days_compared": 11,
+   "high_match": 11,
+   "low_match": 8,
+   "mismatches": [
+    {
+     "day": "2026-10-15",
+     "fine_H": 1.12693,
+     "fine_L": 1.11956,
+     "daily_H": 1.12693,
+     "daily_L": 1.12081
+    },
+    {
+     "day": "2026-10-18",
+     "fine_H": 1.12347,
+     "fine_L": 1.11865,
+     "daily_H": 1.12347,
+     "daily_L": 1.11807
+    },
+    {
+     "day": "2026-10-25",
+     "fine_H": 1.12266,
+     "fine_L": 1.11731,
+     "daily_H": 1.12266,
+     "daily_L": 1.11732
+    }
+   ]
+  },
   "t7_vs_h4_printed": {
    "mode": "printed",
    "days_compared": 105,
@@ -26239,9 +26621,170 @@
      "daily_L": 1.13769
     }
    ]
+  },
+  "h4_vs_d1_session": {
+   "mode": "session",
+   "days_compared": 35,
+   "high_match": 26,
+   "low_match": 25,
+   "mismatches": [
+    {
+     "day": "2026-10-18",
+     "fine_H": 1.12347,
+     "fine_L": 1.11865,
+     "daily_H": 1.12347,
+     "daily_L": 1.11807
+    },
+    {
+     "day": "2026-10-22",
+     "fine_H": 1.12233,
+     "fine_L": 1.11845,
+     "daily_H": 1.12265,
+     "daily_L": 1.11845
+    },
+    {
+     "day": "2026-10-25",
+     "fine_H": 1.12266,
+     "fine_L": 1.1171,
+     "daily_H": 1.12266,
+     "daily_L": 1.11732
+    },
+    {
+     "day": "2026-10-26",
+     "fine_H": 1.11744,
+     "fine_L": 1.11219,
+     "daily_H": 1.11769,
+     "daily_L": 1.11219
+    },
+    {
+     "day": "2026-10-28",
+     "fine_H": 1.11977,
+     "fine_L": 1.11047,
+     "daily_H": 1.11853,
+     "daily_L": 1.11047
+    },
+    {
+     "day": "2026-11-01",
+     "fine_H": 1.1237,
+     "fine_L": 1.11627,
+     "daily_H": 1.1237,
+     "daily_L": 1.11452
+    },
+    {
+     "day": "2026-11-02",
+     "fine_H": 1.12628,
+     "fine_L": 1.11751,
+     "daily_H": 1.12067,
+     "daily_L": 1.11751
+    },
+    {
+     "day": "2026-11-03",
+     "fine_H": 1.1273,
+     "fine_L": 1.12131,
+     "daily_H": 1.1273,
+     "daily_L": 1.11805
+    },
+    {
+     "day": "2026-11-05",
+     "fine_H": 1.12127,
+     "fine_L": 1.1131,
+     "daily_H": 1.12347,
+     "daily_L": 1.1131
+    },
+    {
+     "day": "2026-11-08",
+     "fine_H": 1.12267,
+     "fine_L": 1.11512,
+     "daily_H": 1.12249,
+     "daily_L": 1.11331
+    }
+   ]
   }
  },
  "digest": {
+  "d1": {
+   "years": [
+    {
+     "year": 2026,
+     "bars": 36,
+     "active_days": 36,
+     "bars_per_day": 1.0,
+     "implied_ticks_per_day": 86400.0,
+     "median_min_per_bar": 1440.0,
+     "avg_range_usd": 0.00629,
+     "median_range_usd": 0.00563,
+     "avg_range_pct": 0.57,
+     "median_range_pct": 0.51,
+     "cost_base_pct_of_avg_range": 0.16,
+     "cost_stress_pct_of_avg_range": 0.48
+    }
+   ],
+   "hourly": {
+    "profile": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     25,
+     0
+    ],
+    "dead_hours": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     23
+    ],
+    "top_hours": [
+     22,
+     21,
+     0,
+     1,
+     2,
+     3
+    ],
+    "first_bar_hour_histogram": {
+     "21": 11,
+     "22": 25
+    }
+   },
+   "febmar": null
+  },
   "h1": {
    "years": [
     {
@@ -26558,13 +27101,13 @@
     },
     {
      "year": 2026,
-     "bars": 1386,
-     "active_days": 278,
+     "bars": 1441,
+     "active_days": 289,
      "bars_per_day": 5.0,
-     "implied_ticks_per_day": 71793.0,
+     "implied_ticks_per_day": 71801.0,
      "median_min_per_bar": 240.0,
-     "avg_range_usd": 0.00243,
-     "median_range_usd": 0.00207,
+     "avg_range_usd": 0.00242,
+     "median_range_usd": 0.00208,
      "avg_range_pct": 0.21,
      "median_range_pct": 0.18,
      "cost_base_pct_of_avg_range": 0.41,
@@ -26575,27 +27118,27 @@
     "profile": [
      0,
      2110,
-     1083,
+     1092,
      0,
      0,
      2111,
-     1083,
+     1092,
      0,
      0,
      2111,
-     1082,
+     1091,
      0,
      0,
      2111,
-     1082,
+     1091,
      0,
      0,
      2112,
-     1087,
+     1096,
      0,
      0,
      2110,
-     1086,
+     1096,
      0
     ],
     "dead_hours": [
@@ -26622,12 +27165,12 @@
     ],
     "first_bar_hour_histogram": {
      "1": 2110,
-     "2": 1083,
+     "2": 1092,
      "5": 1,
      "17": 1,
      "18": 5,
      "21": 421,
-     "22": 229
+     "22": 231
     }
    },
    "febmar": {
@@ -26704,45 +27247,45 @@
     },
     {
      "year": 2026,
-     "bars": 139010,
-     "active_days": 278,
-     "bars_per_day": 500.0,
-     "implied_ticks_per_day": 50004.0,
+     "bars": 144736,
+     "active_days": 289,
+     "bars_per_day": 500.8,
+     "implied_ticks_per_day": 50082.0,
      "median_min_per_bar": 1.87,
      "avg_range_usd": 0.00023,
      "median_range_usd": 0.00021,
      "avg_range_pct": 0.02,
      "median_range_pct": 0.02,
-     "cost_base_pct_of_avg_range": 4.28,
-     "cost_stress_pct_of_avg_range": 12.84
+     "cost_base_pct_of_avg_range": 4.3,
+     "cost_stress_pct_of_avg_range": 12.89
     }
    ],
    "hourly": {
     "profile": [
-     26326,
-     30358,
-     23622,
-     19604,
-     17065,
-     21521,
-     32522,
-     43409,
-     43946,
-     38250,
-     34229,
-     35341,
-     47795,
-     58261,
-     62407,
-     53830,
-     40165,
-     32601,
-     31413,
-     28395,
-     18020,
-     8106,
-     11277,
-     14171
+     26529,
+     30579,
+     23812,
+     19761,
+     17184,
+     21664,
+     32700,
+     43701,
+     44306,
+     38578,
+     34527,
+     35605,
+     48116,
+     58665,
+     62871,
+     54317,
+     40538,
+     32877,
+     31603,
+     28523,
+     18144,
+     8177,
+     11299,
+     14284
     ],
     "dead_hours": [],
     "top_hours": [
@@ -26754,9 +27297,9 @@
      7
     ],
     "first_bar_hour_histogram": {
-     "0": 1268,
+     "0": 1277,
      "21": 168,
-     "22": 89,
+     "22": 91,
      "23": 1
     }
    },
@@ -26894,45 +27437,45 @@
     },
     {
      "year": 2026,
-     "bars": 18533,
-     "active_days": 278,
-     "bars_per_day": 66.7,
-     "implied_ticks_per_day": 49999.0,
-     "median_min_per_bar": 14.58,
-     "avg_range_usd": 0.00069,
-     "median_range_usd": 0.00062,
+     "bars": 19297,
+     "active_days": 289,
+     "bars_per_day": 66.8,
+     "implied_ticks_per_day": 50079.0,
+     "median_min_per_bar": 14.53,
+     "avg_range_usd": 0.00068,
+     "median_range_usd": 0.00061,
      "avg_range_pct": 0.06,
      "median_range_pct": 0.05,
-     "cost_base_pct_of_avg_range": 1.45,
-     "cost_stress_pct_of_avg_range": 4.36
+     "cost_base_pct_of_avg_range": 1.46,
+     "cost_stress_pct_of_avg_range": 4.38
     }
    ],
    "hourly": {
     "profile": [
-     3499,
-     4062,
-     3148,
-     2589,
-     2295,
-     2887,
-     4321,
-     5777,
-     5877,
-     5086,
-     4585,
-     4689,
-     6405,
-     7754,
-     8296,
-     7171,
-     5378,
-     4352,
-     4183,
-     3778,
-     2416,
-     1081,
-     1477,
-     1910
+     3526,
+     4092,
+     3173,
+     2609,
+     2312,
+     2906,
+     4344,
+     5816,
+     5925,
+     5131,
+     4625,
+     4722,
+     6447,
+     7809,
+     8356,
+     7239,
+     5426,
+     4390,
+     4208,
+     3796,
+     2432,
+     1090,
+     1481,
+     1925
     ],
     "dead_hours": [],
     "top_hours": [
@@ -26944,12 +27487,12 @@
      7
     ],
     "first_bar_hour_histogram": {
-     "0": 1266,
+     "0": 1275,
      "1": 1,
      "2": 1,
      "21": 88,
-     "22": 143,
-     "23": 27
+     "22": 144,
+     "23": 28
     }
    },
    "febmar": {
@@ -26974,9 +27517,9 @@
  },
  "readiness": [
   "t500 ABSENT: MA layer not runnable; t500 exports required.",
-  "t100 2022-01-02..2026-11-20: entry layer READY (772634 bars), but faithful-transpose cells NOT runnable - t500 MA layer absent, t500 exports required.",
+  "t100 2022-01-02..2026-12-03: entry layer READY (778360 bars), but faithful-transpose cells NOT runnable - t500 MA layer absent, t500 exports required.",
   "not present in this run: t300, t500. t300 would be derivable from t100 (groups of 3, phase calibrated by sweep) if t100 present; t750 from t1 ticks (groups of 750) where tick coverage exists; neither is derivable from a coarser bar file alone.",
-  "present extra timeframes enabling cross-validation: t750, h4. NOT present in this run: t300.",
+  "present extra timeframes enabling cross-validation: t750, h4, d1. NOT present in this run: t300.",
   "No strategy backtest in this run - receipt and digest only; the strategy grid is a separate, later prompt."
  ],
  "thresholds": {
